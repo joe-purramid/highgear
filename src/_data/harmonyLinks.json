@@ -2,26 +2,30 @@
   {
     "title": "Find a chapter",
     "text": "Locate a chorus near you and visit a rehearsal.",
-    "url": null,
+    "url": "https://www.harmonyinc.org/chapters",
+    "host": "harmonyinc.org",
     "todo": "CHAPTER LOCATOR URL"
   },
   {
     "title": "Contests & convention",
     "text": "Area and international competitions for quartets and choruses.",
-    "url": null,
+    "url": "https://www.harmonyinc.org/dbpage.php?pg=calendar",
+    "host": "harmonyinc.org",
     "todo": "EVENTS URL"
   },
   {
     "title": "Education",
     "text": "Coaching, workshops and resources for singers at every level.",
-    "url": null,
+    "url": "https://www.harmonyinc.org/learning",
+    "host": "harmonyinc.org",
     "todo": "EDUCATION URL"
   },
   {
     "title": "New England Voices in Harmony",
     "titleHtml": "New England <span class=\"nowrap\">Voices in Harmony</span>",
     "text": "High Gear's home region within Harmony, Inc.",
-    "url": null,
+    "url": "https://www.newenglandvoicesinharmony.org/",
+    "host": "newenglandvoicesinharmony.org",
     "todo": "AREA URL"
   }
 ]

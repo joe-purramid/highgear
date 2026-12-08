@@ -1,0 +1,6 @@
+{
+  "logo": "images/first-gear.png",
+  "members": [
+    { "part": "Bass", "name": "Deb Green", "pronouns": "(She/Her)", "photo": "images/highgear3.jpg", "crop": { "left": 310, "top": 85, "size": 260 }, "cropTall": { "left": 315, "top": 95, "width": 230, "height": 370 }, "bio": null }
+  ]
+}

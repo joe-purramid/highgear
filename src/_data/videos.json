@@ -1,9 +1,9 @@
 {
   "captionsOnAll": false,
-  "featured": { "id": null, "title": null, "event": null },
+  "featured": { "id": "gNzMT8ntha8", "title": "Maybe This Time", "event": "2025 IC&C, Hershey, PA" },
   "more": [
-    { "id": null, "title": null, "event": null },
-    { "id": null, "title": null, "event": null },
+    { "id": "bOs4tZHTh9w", "title": "It's Over, Isn't It?", "event": "2025 IC&C, Hershey, PA" },
+    { "id": "WjzpsJQWkfo", "title": "Louise", "event": "2024 IC&C, Louisville, KY", "note": "Captions unavailable" },
     { "id": null, "title": null, "event": null }
   ]
 }

@@ -13,7 +13,10 @@ scripts: ["/js/videos.js"]
 <p class="eyebrow">Videos</p>
 <h1 id="page-title" class="h1">Hear us ring</h1>
 </div>
-<a href="{{ site.youtubeChannel or 'https://www.youtube.com/' }}" class="btn btn--outline-light"{% if not site.youtubeChannel %} data-todo="YouTube channel URL"{% endif %}>Our YouTube channel {{ external() }}</a>
+{#- Hidden until the channel URL is set in site.js (youtubeChannel). -#}
+{%- if site.youtubeChannel %}
+<a href="{{ site.youtubeChannel }}" class="btn btn--outline-light">Our YouTube channel {{ external() }}</a>
+{%- endif %}
 </div>
 <div class="video video--featured">
 {% set v = videos.featured %}{% set featured = true %}

@@ -29,8 +29,8 @@ export default {
     performanceAlt:
       "High Gear on a contest stage under blue lights, arm in arm and wearing medals, left to right: Ari Schmidt, Deb Green, Jennifer Selby and Christina Tramack.",
     performancePosition: "50% 5%",
-    harmonyLogo: null,
-    bhsLogo: null,
+    harmonyLogo: "images/harmony_logo.jpeg",
+    bhsLogo: "images/bhs_logo.png",
   },
 
   // Home hero intro and About page story.

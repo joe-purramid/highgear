@@ -16,9 +16,9 @@
 {%- if featured %}
 <div class="stack" style="--stack: 4px">
 <h2 class="video__title">{{ orTodo(v.title, "SONG TITLE") }}</h2>
-<p class="video__event">{{ orTodo(v.event, "EVENT OR CONTEST · MONTH YEAR") }}</p>
+<p class="video__event">{{ orTodo(v.event, "EVENT OR CONTEST · MONTH YEAR") }}{% if v.note %}<span class="video__note">{{ v.note }}</span>{% endif %}</p>
 </div>
 {%- else %}
 <h3 class="video__title">{{ orTodo(v.title, "SONG TITLE") }}</h3>
-<p class="video__event">{{ orTodo(v.event, "EVENT · MONTH YEAR") }}</p>
+<p class="video__event">{{ orTodo(v.event, "EVENT · MONTH YEAR") }}{% if v.note %}<span class="video__note">{{ v.note }}</span>{% endif %}</p>
 {%- endif %}
