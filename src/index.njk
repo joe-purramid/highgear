@@ -36,12 +36,12 @@ title: Home
 {%- asyncEach m in members %}
 <li class="voice">
 {%- if m.photo %}
-<div class="portrait">{% image m.photo, m.name, "(min-width: 1024px) 290px, 50vw", [180, 300, 600], { crop: m.crop } %}</div>
+<div class="portrait">{% image m.photo, m.fullName or m.name, "(min-width: 1024px) 290px, 50vw", [180, 300, 600], { crop: m.crop } %}</div>
 {%- else %}
 {{ placeholder("PORTRAIT", "portrait") }}
 {%- endif %}
 <p class="part-label">{{ m.part }}</p>
-<p class="voice__name">{{ m.name }}</p>
+<p class="voice__name">{{ m.fullName or m.name }}</p>
 </li>
 {%- endeach %}
 </ul>
