@@ -1138,6 +1138,8 @@ main {
 }
 .sing .grid {
   --gap: 24px;
+  /* Every row the same height, so a card alone on its row matches the rest. */
+  grid-auto-rows: 1fr;
 }
 .sing li {
   display: flex;
@@ -1178,6 +1180,10 @@ main {
   font-size: 16px;
   font-weight: 700;
   color: var(--brown-text);
+}
+/* Two-line address: tighter spacing so both lines read as one link. */
+.link-card__host--stacked {
+  line-height: 1.15;
 }
 
 /* ---------- Contact ---------- */

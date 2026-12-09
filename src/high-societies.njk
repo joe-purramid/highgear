@@ -33,7 +33,7 @@ description: High Gear is a quartet member of Harmony, Inc. and competes in the 
 <a href="{{ card.url or 'https://harmonyinc.org/' }}" class="link-card"{% if not card.url %} data-todo="{{ card.todo }}"{% endif %}>
 <span class="link-card__title">{{ (card.titleHtml or card.title) | safe }}</span>
 <span class="link-card__text">{{ card.text }}</span>
-<span class="link-card__go">{% if card.url %}<span>{{ (card.hostHtml or card.host) | safe }}</span>{% else %}{{ todo(card.todo) }}{% endif %} {{ external() }}</span>
+<span class="link-card__go">{% if card.url %}<span{% if card.hostHtml %} class="link-card__host--stacked"{% endif %}>{{ (card.hostHtml or card.host) | safe }}</span>{% else %}{{ todo(card.todo) }}{% endif %} {{ external() }}</span>
 </a>
 </li>
 {%- endfor %}
