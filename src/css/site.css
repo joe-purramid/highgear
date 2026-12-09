@@ -1172,7 +1172,7 @@ main {
 }
 .link-card__go {
   display: inline-flex;
-  align-items: center;
+  align-items: flex-end;
   gap: 6px;
   margin-top: auto;
   font-size: 16px;
