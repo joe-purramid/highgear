@@ -34,6 +34,6 @@ export default {
   },
 
   // Home hero intro and About page story.
-  intro: null,
+  intro: "Friends sharing their love of music through performance, competition, and excellence.",
   story: [null, null],
 };

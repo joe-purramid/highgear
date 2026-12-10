@@ -16,9 +16,9 @@ description: High Gear is a quartet member of Harmony, Inc. and competes in the 
 <div class="society__text stack">
 <p class="eyebrow">Our parent organization</p>
 <h1 id="page-title" class="h1">Harmony, Inc.</h1>
-<p class="lede">An international organization of women singing barbershop harmony, founded in 1959. Its choruses and quartets across North America compete, perform and teach — and High Gear is proud to be one of them.</p>
+<p class="lede">An international organization of women and AFAB members, singing barbershop harmony. It was founded in 1959 and is represented by choruses and quartets across North America. High Gear was founded and performs as a proud area 2 Harmony quartet.</p>
 <div class="btn-row">
-<a href="https://harmonyinc.org/" class="btn btn--ink">Visit harmonyinc.org {{ external() }}</a>
+<a href="https://harmonyinc.org/" class="btn btn--ink" target="_blank" rel="noopener noreferrer">Visit harmonyinc.org {{ external(true) }}</a>
 </div>
 </div>
 </div>
@@ -30,15 +30,15 @@ description: High Gear is a quartet member of Harmony, Inc. and competes in the 
 <ul class="grid">
 {%- for card in harmonyLinks %}
 <li>
-<a href="{{ card.url or 'https://harmonyinc.org/' }}" class="link-card"{% if not card.url %} data-todo="{{ card.todo }}"{% endif %}>
+<a href="{{ card.url or 'https://harmonyinc.org/' }}" class="link-card" target="_blank" rel="noopener noreferrer"{% if not card.url %} data-todo="{{ card.todo }}"{% endif %}>
 <span class="link-card__title">{{ (card.titleHtml or card.title) | safe }}</span>
 <span class="link-card__text">{{ card.text }}</span>
-<span class="link-card__go">{% if card.url %}<span{% if card.hostHtml %} class="link-card__host--stacked"{% endif %}>{{ (card.hostHtml or card.host) | safe }}</span>{% else %}{{ todo(card.todo) }}{% endif %} {{ external() }}</span>
+<span class="link-card__go">{% if card.url %}<span{% if card.hostHtml %} class="link-card__host--stacked"{% endif %}>{{ (card.hostHtml or card.host) | safe }}</span>{% else %}{{ todo(card.todo) }}{% endif %} {{ external(true) }}</span>
 </a>
 </li>
 {%- endfor %}
 </ul>
-<p class="small-note">Links marked ↗ open Harmony, Inc. and New England Voices in Harmony websites.</p>
+<p class="small-note">Links marked ↗ open in a new tab.</p>
 </div>
 </section>
 
@@ -47,10 +47,10 @@ description: High Gear is a quartet member of Harmony, Inc. and competes in the 
 <div class="wrap split">
 <div class="society__text stack">
 <h2 id="bhs-title" class="h2">Barbershop Harmony Society</h2>
-<p class="lede">Founded in 1938 in Tulsa, Oklahoma, and now headquartered in Nashville, the Barbershop Harmony Society kept the barbershop tradition alive through the twentieth century. Today it welcomes singers of every gender in quartets and choruses across North America and beyond.</p>
-<p class="bhs__district">High Gear competes in the Northeast District.</p>
+<p class="lede">An international organization of all genders and gender identities, singing barbershop harmony. It was founded in 1938, with choruses and quartets now across the globe. High Gear competes in the northeast district.</p>
+{# <p class="bhs__district">High Gear competes in the Northeast District.</p> #}
 <div class="btn-row">
-<a href="https://www.barbershop.org/" class="btn btn--cream">Visit barbershop.org {{ external() }}</a>
+<a href="https://www.barbershop.org/" class="btn btn--cream" target="_blank" rel="noopener noreferrer">Visit barbershop.org {{ external(true) }}</a>
 </div>
 </div>
 {%- if site.images.bhsLogo %}

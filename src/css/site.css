@@ -890,8 +890,35 @@ main {
   font-weight: 400;
   font-size: 16px;
 }
-.stack-figure li:nth-child(even) {
-  margin-left: 24px;
+/* Pyramid: each part is wider than the one above it, centred. */
+.stack-figure li {
+  margin-inline: auto;
+}
+.stack-figure li:nth-child(1) {
+  width: 62%;
+}
+.stack-figure li:nth-child(2) {
+  width: 75%;
+}
+.stack-figure li:nth-child(3) {
+  width: 88%;
+}
+.stack-figure li:nth-child(4) {
+  width: 100%;
+}
+@media (max-width: 39.99em) {
+  .stack-figure li:nth-child(1) {
+    width: 76%;
+  }
+  .stack-figure li:nth-child(2) {
+    width: 84%;
+  }
+  .stack-figure li:nth-child(3) {
+    width: 92%;
+  }
+  .stack-figure li {
+    padding-inline: 14px;
+  }
 }
 .stack-figure .p-tenor {
   background: var(--staff);
